@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Kitty & Friends World</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f6;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #e99abb;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 16px;
+            margin-top: 8px;
+        }
+
+        nav {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 2px solid #f4c2d7;
+        }
+
+        nav a {
+            color: #d66c9a;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a83d70;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 15px;
+        }
+
+        .banner {
+            width: 100%;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .banner img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 3px solid #f4c2d7;
+        }
+
+        .introducao {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid #f4c2d7;
+        }
+
+        .introducao h2 {
+            color: #d66c9a;
+            margin-bottom: 10px;
+        }
+
+        article {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #f4c2d7;
+        }
+
+        article h2 {
+            color: #d66c9a;
+            margin-bottom: 12px;
+        }
+
+        article p {
+            margin-bottom: 12px;
+        }
+
+        .imagem-post {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 12px;
+        }
+
+        .reacoes {
+            margin-top: 20px;
+            border-top: 1px solid #f4c2d7;
+            padding-top: 15px;
+        }
+
+        .reacoes button {
+            background-color: #fff0f6;
+            border: 1px solid #e99abb;
+            border-radius: 20px;
+            padding: 8px 13px;
+            margin: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .reacoes button:hover {
+            background-color: #f8d6e5;
+        }
+
+        .reacoes button.active {
+            background-color: #e99abb;
+        }
+
+        footer {
+            background-color: #e99abb;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            article {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎀 Hello Kitty & Friends World 🎀</h1>
+        <p>Um universo de fofura, amizade e personagens inesquecíveis!</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#universo">O Universo</a>
+        <a href="#hello-kitty">Hello Kitty</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#curiosidades">Curiosidades</a>
+    </nav>
+
+    <main class="container" id="inicio">
+
+        <!-- IMAGEM DE HELLO KITTY E TODOS OS AMIGOS -->
+        <div class="banner">
+            <img src="imagens-hello-friends.png.png"
+                alt="Hello Kitty e seus amigos">
+        </div>
+
+        <section class="introducao">
+            <h2>Bem-vindos ao nosso universo!</h2>
+
+            <p>
+                Este espaço é dedicado ao mundo encantador de Hello Kitty
+                e seus amigos. Aqui você encontrará curiosidades,
+                informações sobre os personagens e um pouquinho
+                da história desse universo tão especial.
+            </p>
+        </section>
+
+        <article id="universo">
+            <h2>Conheça o universo Hello Kitty & Friends</h2>
+
+            <p>
+                Hello Kitty & Friends faz parte do universo criado pela
+                empresa japonesa Sanrio. Esse mundo reúne personagens
+                com personalidades diferentes, histórias divertidas
+                e mensagens sobre amizade, carinho e respeito.
+            </p>
+
+            <p>
+                Cada personagem possui características próprias,
+                tornando esse universo especial para pessoas de
+                diferentes idades.
+            </p>
+
+            <div class="reacoes">
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">👎 <span>0</span></button>
+                <button onclick="reagir(this)">😂 <span>0</span></button>
+            </div>
+        </article>
+
+        <article id="hello-kitty">
+            <h2>Hello Kitty: muito mais que um rostinho fofo</h2>
+
+            <!-- IMAGEM SOMENTE DA HELLO KITTY -->
+            <img class="imagem-post"
+                src="imagem-hellokitty.png.png"
+                alt="Hello Kitty">
+
+            <p>
+                Criada pela Sanrio em 1974, Hello Kitty é uma personagem
+                conhecida mundialmente. Ela é representada por uma
+                gatinha branca que usa um laço e possui uma personalidade
+                alegre e amigável.
+            </p>
+
+            <p>
+                Seu lema está relacionado à amizade e à ideia de que
+                nunca temos amigos demais. Ao longo dos anos, conquistou
+                fãs em diferentes partes do mundo.
+            </p>
+
+            <div class="reacoes">
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">👎 <span>0</span></button>
+                <button onclick="reagir(this)">😂 <span>0</span></button>
+            </div>
+        </article>
+
+        <article id="personagens">
+            <h2>Conheça os amigos da Hello Kitty</h2>
+
+            <p>
+                O universo Sanrio possui diversos personagens queridos.
+                Entre eles estão:
+            </p>
+
+            <p>
+                <strong>My Melody:</strong> uma coelhinha conhecida
+                por seu capuz rosa e sua personalidade doce.
+            </p>
+
+            <p>
+                <strong>Kuromi:</strong> possui um estilo mais
+                rebelde e divertido, usando um capuz preto.
+            </p>
+
+            <p>
+                <strong>Cinnamoroll:</strong> um cachorrinho branco
+                com orelhas grandes que permitem que ele voe.
+            </p>
+
+            <p>
+                <strong>Pompompurin:</strong> um cachorrinho amarelo
+                conhecido por sua boina marrom.
+            </p>
+
+            <p>
+                <strong>Keroppi:</strong> um sapinho alegre que
+                adora aventuras.
+            </p>
+
+            <div class="reacoes">
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">👎 <span>0</span></button>
+                <button onclick="reagir(this)">😂 <span>0</span></button>
+            </div>
+        </article>
+
+        <article id="curiosidades">
+            <h2>Curiosidades sobre o universo Sanrio</h2>
+
+            <p>
+                • Hello Kitty foi criada no Japão em 1974.
+            </p>
+
+            <p>
+                • Seu aniversário é comemorado no dia 1º de novembro.
+            </p>
+
+            <p>
+                • Ela possui uma irmã gêmea chamada Mimmy.
+            </p>
+
+            <p>
+                • A personagem é conhecida mundialmente e aparece
+                em diversos produtos, animações e colaborações.
+            </p>
+
+            <div class="reacoes">
+                <button onclick="reagir(this)">❤️ <span>0</span></button>
+                <button onclick="reagir(this)">👍 <span>0</span></button>
+                <button onclick="reagir(this)">👎 <span>0</span></button>
+                <button onclick="reagir(this)">😂 <span>0</span></button>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>🎀 Hello Kitty & Friends World 🎀</p>
+        <p>Um mundo de amizade, carinho e fofura!</p>
+    </footer>
+
+    <script>
+        function reagir(botao) {
+
+            let contador = botao.querySelector("span");
+
+            let curtiu = botao.classList.contains("active");
+
+            if (curtiu) {
+                contador.textContent =
+                    Number(contador.textContent) - 1;
+
+                botao.classList.remove("active");
+
+            } else {
+                contador.textContent =
+                    Number(contador.textContent) + 1;
+
+                botao.classList.add("active");
+            }
+
+        }
+    </script>
+
+</body>
+</html>
